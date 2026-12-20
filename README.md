@@ -16,8 +16,8 @@
 - **[CotaFL](https://lucascdornelas.dev/tcc-cotafl.pdf)** *(Thesis · CEFET-MG)*<br />
   Autonomous ReAct bug-localization agent inside ephemeral Docker sandboxes — `50.12% Top-1` across `415` SWE-bench Verified bugs (`$0.11` avg), outperforming AgentFL.
 
-- **Enxame** *(building)*<br />
-  Self-hosted agent platform unifying triggers, tools, agents, and knowledge bases.
+- **[enxame](https://github.com/lucascdornelas/enxame)**<br />
+  Self-hosted, multi-tenant AI agent platform with declarative Blueprints, MCP tools, omnichannel inbox, multi-agent orchestration, and hard monthly cost ceilings (`FastAPI`, `LangGraph`, `pgvector`).
 
 - **[always-on-agents](https://github.com/lucascdornelas/always-on-agents)**<br />
   Proactive agent architecture MVP with a decoupled Handler, Queue, and Worker loop.
@@ -33,7 +33,7 @@
 ### Focus areas
 
 - **AI & Agents**<br />
-  LLMs, RAG, LangChain, LangGraph, Google ADK, tool-use, workflows
+  LLMs, RAG, MCP, LangChain, LangGraph, Google ADK, tool-use, workflows
 - **Evals & Production**<br />
   LangSmith, Langfuse, LLM-as-judge, guardrails, Datadog
 - **Backend & Data**<br />
