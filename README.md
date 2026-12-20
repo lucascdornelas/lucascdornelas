@@ -22,6 +22,11 @@
 - **[always-on-agents](https://github.com/lucascdornelas/always-on-agents)**<br />
   Proactive agent architecture MVP with a decoupled Handler, Queue, and Worker loop.
 
+### Education
+
+- **Postgraduate in Software Architecture** · PUC Minas *(in progress)*
+- **B.Sc. in Computer Engineering** · CEFET-MG
+
     </td>
     <td width="44%" valign="top">
 
