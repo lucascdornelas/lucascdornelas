@@ -1,57 +1,55 @@
-# Hi there! I'm Lucas C. Dornelas 👋
-Crafting solutions, one line of code at a time.
+<p align="center">
+  <a href="https://lucascdornelas.dev/en">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <img alt="Lucas Dornelas — Senior AI Engineer @ Onfly" src="./assets/hero-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-## 💻 About Me
+<table>
+  <tr>
+    <td width="56%" valign="top">
 
-I'm a **Software Engineer** with a focus on **web full-stack development**. I have extensive experience with **JavaScript**, **TypeScript** and **Python**, using **React, Vite, Next.js** for the frontend and **Node.js** for the backend. I'm passionate about creating scalable applications, integrating microservices, and following clean architecture principles.
+### Selected work
 
-## 📈 Stats
+- **[CotaFL](https://lucascdornelas.dev/tcc-cotafl.pdf)** *(Thesis · CEFET-MG)*<br />
+  Autonomous ReAct bug-localization agent inside ephemeral Docker sandboxes — `50.12% Top-1` across `415` SWE-bench Verified bugs (`$0.11` avg), outperforming AgentFL.
 
-<div align="left">
-  <p align="left"> <img src="https://komarev.com/ghpvc/?username=lucascdornelas&label=Profile%20views&color=0e75b6&style=flat" alt="lucascdornelas" /> </p>
-  <a href="https://github.com/lucascdornelas">
-  <img height="180em" src="https://github-readme-stats-git-master-lucascdornelas-projects.vercel.app/api?username=lucascdornelas&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-git-master-lucascdornelas-projects.vercel.app/api/top-langs/?username=lucascdornelas&theme=dark&layout=compact"/>
-  <img height="180em" src="https://github.com/lucascdornelas/lucascdornelas/blob/main/images/stat.svg"/>
-</div>
+- **Enxame** *(building)*<br />
+  Self-hosted agent platform unifying triggers, tools, agents, and knowledge bases.
 
-## 🛠️ Tech Stack
+- **[always-on-agents](https://github.com/lucascdornelas/always-on-agents)**<br />
+  Proactive agent architecture MVP with a decoupled Handler, Queue, and Worker loop.
 
-### Programming Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+    </td>
+    <td width="44%" valign="top">
 
-### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-000000?style=for-the-badge&logo=zustand&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+### Focus areas
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+- **AI & Agents**<br />
+  LLMs, RAG, LangChain, LangGraph, Google ADK, tool-use, workflows
+- **Evals & Production**<br />
+  LangSmith, Langfuse, LLM-as-judge, guardrails, Datadog
+- **Backend & Data**<br />
+  Python, TypeScript, Node.js / NestJS, PostgreSQL, MongoDB, Redis, GCP, Docker
+- **Frontend**<br />
+  React, Next.js, Vite, Tailwind CSS
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white)
+### Latest writing
 
-### Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI/CD-1E90FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Testing](https://img.shields.io/badge/Testing-15C213?style=for-the-badge&logo=jest&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+- [From the pyramid to the diamond](https://lucascdornelas.dev/en/blog/da-piramide-ao-diamante) — *Sep 2026*
 
-Let's build something amazing together! 
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <samp>
+    <a href="https://lucascdornelas.dev/en">lucascdornelas.dev</a> ·
+    <a href="https://lucascdornelas.dev/en/blog">blog</a> ·
+    <a href="https://www.linkedin.com/in/lucas-c-dornelas/">linkedin</a> ·
+    <a href="https://lucascdornelas.dev/tcc-cotafl.pdf">cotafl.pdf</a> ·
+    <a href="mailto:lucascdornelas@gmail.com">email</a>
+  </samp>
+</p>
